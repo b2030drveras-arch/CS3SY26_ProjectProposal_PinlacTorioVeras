@@ -1,7 +1,7 @@
 ### Project Title or Name of the Application	: School Energy Consumption Tracker
 ### Section			   	      : 9-Beryllium
 ### Group Members			    : Pinlac, Torio, Veras
-### Date (Proposal Date)  : Nov 13, 2026
+### Date (Proposal Date)  : Nov 13, 2026, (REVISED Dec 22, 2026)
 
 ### Project Description:
 
@@ -20,7 +20,7 @@ ATTRIBUTES
 METHODS  
     calcEnergyBill(): returns the total cost of the electricity bill according to the individual consumption of each electronic  
     calcEnergy(): returns the total energy used in the specific place according to the individual consumption of each electronic  
-    arrangeElectronics(): arranges the list of electronic devices according to their total energy consumption cost
+    displayReport(): arranges the list of electronic devices according to their total energy consumption cost and prints a report
 
 2) Campus
 - Inherits from Place class  
@@ -31,7 +31,11 @@ ATTRIBUTES
     buildings: list, the list of all the buildings in the campus  
 METHODS  
     Methods of Place class  
-    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost fo electricity 
+    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost fo electricity
+    getBuildings(): returns the list buildings
+    addBuilding(): adds a building to the list
+    removeBuilding(): removes a building from the list given its details
+
 		
 3) Building
 - Composition relationship with Room
@@ -41,6 +45,10 @@ ATTRIBUTES
     rooms: list, the list of all the rooms in the building  
 METHODS  
     Methods of Place Class
+    getRooms(): returns the list rooms
+    addRoom(): adds a room to the list of rooms
+    removeRoom(): removes a room from the list given its details
+
 
 
 4) Room
@@ -51,6 +59,10 @@ ATTRIBUTES
     electronics: list, the list of all the electronics in the room  
 METHODS  
     Methods of Place Class
+    getElectronics(): returns the list electronics
+    addElectronic(): adds an electronic to the list of electronics
+    removeElectronic(): removes an electronic from the list given its details
+
 
 5) Electronic
 - Zero or more multiplicity with Room class  
@@ -61,6 +73,9 @@ ATTRIBUTES
 METHODS  
     calcPower(): calculates the total energy used by multiplying the wattage in kilowatts and hours used then returns the value  
     calcCost(): calculates the cost of using the appliances for one day by multiplying the power by the electricity rate and returns the value.
+    amount: integer, the amount of this appliance in one room
+    timePeriod: list, holds the start and end time of the period the electronic is used
+
 
 Description  
 Place serves as an abstract class which Campus, Building, and Room will inherit from. The program allows you to instantiate and edit existing campuses, buildings within campuses, and rooms within buildings. The list of electronics is found in the room class which is what will be accessed when retrieving the results in the campus and building level.
@@ -68,7 +83,7 @@ Place serves as an abstract class which Campus, Building, and Room will inherit 
 ### Class Diagram:
 
 
-![Class Diagram](CLASSDIAGRAM.png)
+![Class Diagram](CLASSDIAGRAM_2.png)
 
 ### Goals:
 
