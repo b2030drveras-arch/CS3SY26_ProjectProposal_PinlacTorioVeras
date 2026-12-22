@@ -31,9 +31,9 @@ ATTRIBUTES
     buildings: list, the list of all the buildings in the campus  
 METHODS  
     Methods of Place class  
-    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost of electricity
-    getBuildings(): returns the list buildings
-    addBuilding(): adds a building to the list
+    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost of electricity  
+    getBuildings(): returns the list buildings  
+    addBuilding(): adds a building to the list  
     removeBuilding(): removes a building from the list given its details
 
 		
@@ -44,9 +44,9 @@ ATTRIBUTES
     Attributes of Place class  
     rooms: list, the list of all the rooms in the building  
 METHODS  
-    Methods of Place Class
-    getRooms(): returns the list rooms
-    addRoom(): adds a room to the list of rooms
+    Methods of Place Class  
+    getRooms(): returns the list rooms  
+    addRoom(): adds a room to the list of rooms  
     removeRoom(): removes a room from the list given its details
 
 
@@ -58,9 +58,9 @@ ATTRIBUTES
     Attributes of Place class  
     electronics: list, the list of all the electronics in the room  
 METHODS  
-    Methods of Place Class
-    getElectronics(): returns the list electronics
-    addElectronic(): adds an electronic to the list of electronics
+    Methods of Place Class  
+    getElectronics(): returns the list electronics  
+    addElectronic(): adds an electronic to the list of electronics  
     removeElectronic(): removes an electronic from the list given its details
 
 
@@ -69,8 +69,8 @@ METHODS
 ATTRIBUTES  
     type: string, type of the electronic (e.g. Light bulb, Refrigerator, Air conditioner)  
     wattage: float, the rate the electronic consumes energy  
-    hoursUsed: float, the amount of hours the electronic is used
-    amount: integer, the amount of this appliance in one room
+    hoursUsed: float, the amount of hours the electronic is used  
+    amount: integer, the amount of this appliance in one room  
     timePeriod: list, holds the start and end time of the period the electronic is used  
 METHODS  
     calcPower(): calculates the total energy used by multiplying the wattage in kilowatts and hours used then returns the value  
