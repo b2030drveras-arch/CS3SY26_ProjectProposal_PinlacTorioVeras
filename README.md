@@ -31,7 +31,7 @@ ATTRIBUTES
     buildings: list, the list of all the buildings in the campus  
 METHODS  
     Methods of Place class  
-    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost fo electricity
+    calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost of electricity
     getBuildings(): returns the list buildings
     addBuilding(): adds a building to the list
     removeBuilding(): removes a building from the list given its details
@@ -69,13 +69,12 @@ METHODS
 ATTRIBUTES  
     type: string, type of the electronic (e.g. Light bulb, Refrigerator, Air conditioner)  
     wattage: float, the rate the electronic consumes energy  
-    hoursUsed: float, the amount of hours the electronic is used  
+    hoursUsed: float, the amount of hours the electronic is used
+    amount: integer, the amount of this appliance in one room
+    timePeriod: list, holds the start and end time of the period the electronic is used  
 METHODS  
     calcPower(): calculates the total energy used by multiplying the wattage in kilowatts and hours used then returns the value  
     calcCost(): calculates the cost of using the appliances for one day by multiplying the power by the electricity rate and returns the value.
-    amount: integer, the amount of this appliance in one room
-    timePeriod: list, holds the start and end time of the period the electronic is used
-
 
 Description  
 Place serves as an abstract class which Campus, Building, and Room will inherit from. The program allows you to instantiate and edit existing campuses, buildings within campuses, and rooms within buildings. The list of electronics is found in the room class which is what will be accessed when retrieving the results in the campus and building level.
