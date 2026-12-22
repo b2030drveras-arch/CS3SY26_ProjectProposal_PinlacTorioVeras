@@ -20,7 +20,7 @@ ATTRIBUTES
 METHODS  
     calcEnergyBill(): returns the total cost of the electricity bill according to the individual consumption of each electronic  
     calcEnergy(): returns the total energy used in the specific place according to the individual consumption of each electronic  
-    displayReport(): arranges the list of electronic devices according to their total energy consumption cost and prints a report
+    <mark>displayReport(): arranges the list of electronic devices according to their total energy consumption cost and prints a report</mark>
 
 2) Campus
 - Inherits from Place class  
@@ -32,9 +32,9 @@ ATTRIBUTES
 METHODS  
     Methods of Place class  
     calcDifference(): calculates and returns the difference between the electricity budget and the calculated cost of electricity  
-    getBuildings(): returns the list buildings  
+    <mark>getBuildings(): returns the list buildings  
     addBuilding(): adds a building to the list  
-    removeBuilding(): removes a building from the list given its details
+    removeBuilding(): removes a building from the list given its details</mark>
 
 		
 3) Building
@@ -45,9 +45,9 @@ ATTRIBUTES
     rooms: list, the list of all the rooms in the building  
 METHODS  
     Methods of Place Class  
-    getRooms(): returns the list rooms  
+    <mark>getRooms(): returns the list rooms  
     addRoom(): adds a room to the list of rooms  
-    removeRoom(): removes a room from the list given its details
+    removeRoom(): removes a room from the list given its details</mark>
 
 
 
@@ -59,9 +59,9 @@ ATTRIBUTES
     electronics: list, the list of all the electronics in the room  
 METHODS  
     Methods of Place Class  
-    getElectronics(): returns the list electronics  
+    <mark>getElectronics(): returns the list electronics  
     addElectronic(): adds an electronic to the list of electronics  
-    removeElectronic(): removes an electronic from the list given its details
+    removeElectronic(): removes an electronic from the list given its details</mark>
 
 
 5) Electronic
@@ -70,8 +70,8 @@ ATTRIBUTES
     type: string, type of the electronic (e.g. Light bulb, Refrigerator, Air conditioner)  
     wattage: float, the rate the electronic consumes energy  
     hoursUsed: float, the amount of hours the electronic is used  
-    amount: integer, the amount of this appliance in one room  
-    timePeriod: list, holds the start and end time of the period the electronic is used  
+    <mark>amount: integer, the amount of this appliance in one room  
+    timePeriod: list, holds the start and end time of the period the electronic is used</mark>  
 METHODS  
     calcPower(): calculates the total energy used by multiplying the wattage in kilowatts and hours used then returns the value  
     calcCost(): calculates the cost of using the appliances for one day by multiplying the power by the electricity rate and returns the value.
